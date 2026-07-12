@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CHAPTER:0
 
-## Getting Started
+学生アーティストや音楽イベントの魅力を発信するWebメディアサイトです。
 
-First, run the development server:
+音楽イベント「Misasagi Music Festival 2026」に関連する情報を中心に、ニュース、アーティスト、プログラム、イベント情報などを一つのWebサイト上で閲覧できるよう制作しました。
+
+## Overview
+
+CHAPTER:0は、学生アーティストやイベントを知る「最初のきっかけ」をつくることを目的とした音楽メディアです。
+
+音楽配信サービスや海外のカルチャーメディアを参考に、写真や映像を大きく使用し、アーティストの世界観が伝わるWebデザインを意識しています。
+
+## Features
+
+* イベントや音楽に関するNEWSの掲載
+* 注目コンテンツを紹介するPICK UPセクション
+* PROGRAMS情報の掲載
+* ARTISTSの紹介
+* EVENT情報の掲載
+* 動画を使用したHeroセクション
+* レスポンシブデザイン
+
+## Tech Stack
+
+* Next.js
+* TypeScript
+* Tailwind CSS
+* GitHub
+* Vercel
+
+## Development
+
+開発環境で実行する場合は、以下のコマンドを使用します。
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+ブラウザで `http://localhost:3000` を開いてください。
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Deployment
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+GitHubとVercelを連携し、GitHubへのpushをトリガーとして自動的にデプロイされる環境を構築しています。
 
-## Learn More
+## Project
 
-To learn more about Next.js, take a look at the following resources:
+CHAPTER:0
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Website: https://chapter0-dun.vercel.app/
